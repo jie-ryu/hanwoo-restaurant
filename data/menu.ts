@@ -14,7 +14,7 @@ export const menuItems: MenuItem[] = [
     name: "한우 등심",
     description: "부드러운 육질과 고소한 마블링이 어우러진 한우 등심",
     price: "39,000원",
-    image: "/images/menu-sirloin.png",
+    image: "/images/hanwoo-marbled-sliced.jpg",
     category: "beef",
   },
   {
@@ -46,7 +46,7 @@ export const menuItems: MenuItem[] = [
     name: "한우 모둠",
     description: "등심·안심·채끝을 함께 즐기는 구성으로 여러 명이 나누기 좋음",
     price: "89,000원",
-    image: "/images/menu-assorted.png",
+    image: "/images/hanwoo-raw-platter.jpg",
     category: "beef",
   },
   {
@@ -54,7 +54,7 @@ export const menuItems: MenuItem[] = [
     name: "육회",
     description: "신선한 한우 육회를 매일 아침 손질하여 정성껏 제공",
     price: "28,000원",
-    image: "/images/menu-yukhoe.png",
+    image: "/images/hanwoo-yukhoe-salad.jpg",
     category: "beef",
   },
   {

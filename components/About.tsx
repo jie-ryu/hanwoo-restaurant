@@ -34,8 +34,8 @@ export default function About() {
       <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:gap-16 lg:px-8">
         <div className="relative order-2 aspect-[4/5] w-full overflow-hidden rounded-2xl shadow-xl lg:order-1">
           <Image
-            src="/images/about-main.png"
-            alt={`${storeInfo.name} 매장 대표 이미지`}
+            src="/images/hanwoo-table-spread-1.jpg"
+            alt={`${storeInfo.name}의 정성스러운 한우 상차림`}
             fill
             sizes="(min-width: 1024px) 40vw, 90vw"
             className="object-cover"

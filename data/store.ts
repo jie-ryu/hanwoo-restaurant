@@ -60,20 +60,20 @@ export const storeInfo: StoreInfo = {
   storeImages: [
     {
       id: "store-interior",
-      src: "/images/store-interior.png",
-      alt: "한우가 매장 내부 홀 전경",
+      src: "/images/hanwoo-display-case.jpg",
+      alt: "숙성 중인 한우 원육이 진열된 매장 내 정육 쇼케이스",
       label: "매장 내부",
     },
     {
       id: "store-room",
-      src: "/images/store-room.png",
-      alt: "한우가 프라이빗 룸",
+      src: "/images/hanwoo-room-tables.jpg",
+      alt: "화로가 놓인 좌식 프라이빗 룸 테이블",
       label: "룸",
     },
     {
       id: "store-group",
-      src: "/images/store-group.png",
-      alt: "한우가 단체석 공간",
+      src: "/images/hanwoo-hall-seating.jpg",
+      alt: "여러 팀이 함께 이용할 수 있는 넓은 홀 좌석",
       label: "단체석",
     },
     {

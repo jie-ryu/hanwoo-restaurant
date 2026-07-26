@@ -88,37 +88,45 @@ public/images/
 
 ## 이미지 교체 방법 (중요)
 
-현재 `public/images/` 폴더에는 **실제 매장 사진이 없어 임시(placeholder) 이미지**가 들어가 있습니다.
-브랜드 컬러의 그라데이션과 "실제 이미지로 교체가 필요한 임시 이미지입니다" 문구가 표시된 이미지이며,
-아래 표에 나온 **동일한 파일명**으로 실제 사진 파일을 덮어쓰기만 하면 자동으로 반영됩니다.
-(다른 파일명을 쓰고 싶다면 해당 파일명을 참조하는 `data/store.ts`, `data/menu.ts`, `data/gallery.ts`의 경로 문자열도 함께 수정해주세요.)
+실제 매장 사진(카카오톡으로 전달해주신 사진)을 아래와 같이 반영해 두었습니다.
+`hanwoo-*.jpg` 파일들이 실제 매장/음식 사진이며, 아직 사진이 없는 자리는
+브랜드 컬러 그라데이션의 **임시(placeholder) 이미지**로 남아있습니다.
+사진을 추가/교체하고 싶다면 아래 표의 **동일한 파일명**으로 덮어쓰면 자동으로 반영됩니다.
+(다른 파일명을 쓰고 싶다면 해당 파일명을 참조하는 `data/store.ts`, `data/menu.ts`, `data/gallery.ts`,
+`components/Hero.tsx`, `components/About.tsx`의 경로 문자열도 함께 수정해주세요.)
 
-| 파일 경로 | 용도 | 권장 사진 |
+| 파일 경로 | 용도 | 상태 |
 |---|---|---|
-| `public/images/hero-main.png` | 메인 화면(히어로) 배경 | 한우 마블링 또는 불판에서 구워지는 한우 사진 (가로형, 고화질) |
-| `public/images/about-main.png` | 식당 소개 섹션 | 매장 대표 사진 또는 정성스러운 상차림 사진 (세로형) |
-| `public/images/menu-sirloin.png` | 한우 등심 메뉴 사진 | 정사각형 권장 |
-| `public/images/menu-tenderloin.png` | 한우 안심 메뉴 사진 | 정사각형 권장 |
-| `public/images/menu-striploin.png` | 한우 채끝 메뉴 사진 | 정사각형 권장 |
-| `public/images/menu-special.png` | 한우 특수부위 메뉴 사진 | 정사각형 권장 |
-| `public/images/menu-assorted.png` | 한우 모둠 메뉴 사진 | 정사각형 권장 |
-| `public/images/menu-yukhoe.png` | 육회 메뉴 사진 | 정사각형 권장 |
-| `public/images/menu-doenjang.png` | 된장찌개 메뉴 사진 | 정사각형 권장 |
-| `public/images/menu-naengmyeon.png` | 냉면 메뉴 사진 | 정사각형 권장 |
-| `public/images/store-interior.png` | 매장 안내 - 매장 내부 | 가로형 |
-| `public/images/store-room.png` | 매장 안내 - 룸 | 가로형 |
-| `public/images/store-group.png` | 매장 안내 - 단체석 | 가로형 |
-| `public/images/store-exterior.png` | 매장 안내 - 외관 | 가로형 |
-| `public/images/store-parking.png` | 매장 안내 - 주차장 | 가로형 |
-| `public/images/gallery-marbling.png` | 갤러리 - 한우 마블링 | 정사각형 권장 |
-| `public/images/gallery-grill.png` | 갤러리 - 불판 구이 | 정사각형 권장 |
-| `public/images/gallery-table.png` | 갤러리 - 한우 상차림 | 정사각형 권장 |
-| `public/images/gallery-banchan.png` | 갤러리 - 곁들이 반찬 | 정사각형 권장 |
-| `public/images/gallery-hanwoo-set.png` | 갤러리 - 한우 세트 | 정사각형 권장 |
-| `public/images/og-image.png` | SNS/카카오톡 공유 시 노출되는 대표 이미지(Open Graph) | 1200x630 사이즈 권장 |
+| `public/images/hanwoo-hero-grill.jpg` | 메인 화면(히어로) 배경 | ✅ 실제 사진 반영됨 (숯불 + 원육) |
+| `public/images/hanwoo-table-spread-1.jpg` | 식당 소개 섹션 배경 | ✅ 실제 사진 반영됨 (반찬 상차림) |
+| `public/images/hanwoo-marbled-sliced.jpg` | 한우 등심 메뉴 사진 | ✅ 실제 사진 반영됨 (마블링 클로즈업) |
+| `public/images/menu-tenderloin.png` | 한우 안심 메뉴 사진 | ⏳ 임시 이미지 (교체 필요) |
+| `public/images/menu-striploin.png` | 한우 채끝 메뉴 사진 | ⏳ 임시 이미지 (교체 필요) |
+| `public/images/menu-special.png` | 한우 특수부위 메뉴 사진 | ⏳ 임시 이미지 (교체 필요) |
+| `public/images/hanwoo-raw-platter.jpg` | 한우 모둠 메뉴 사진 | ✅ 실제 사진 반영됨 (원육 플레이트) |
+| `public/images/hanwoo-yukhoe-salad.jpg` | 육회 메뉴 사진 | ✅ 실제 사진 반영됨 (육회무침) |
+| `public/images/menu-doenjang.png` | 된장찌개 메뉴 사진 | ⏳ 임시 이미지 (교체 필요) |
+| `public/images/menu-naengmyeon.png` | 냉면 메뉴 사진 | ⏳ 임시 이미지 (교체 필요) |
+| `public/images/hanwoo-display-case.jpg` | 매장 안내 - 매장 내부 | ✅ 실제 사진 반영됨 (정육 쇼케이스) |
+| `public/images/hanwoo-room-tables.jpg` | 매장 안내 - 룸 | ✅ 실제 사진 반영됨 (좌식 룸 테이블) |
+| `public/images/hanwoo-hall-seating.jpg` | 매장 안내 - 단체석 | ✅ 실제 사진 반영됨 (넓은 홀 좌석) |
+| `public/images/store-exterior.png` | 매장 안내 - 외관 | ⏳ 임시 이미지 (교체 필요) |
+| `public/images/store-parking.png` | 매장 안내 - 주차장 | ⏳ 임시 이미지 (교체 필요) |
+| `public/images/hanwoo-marbled-sliced.jpg` | 갤러리 - 한우 마블링 | ✅ 실제 사진 반영됨 (등심 사진과 공유) |
+| `public/images/hanwoo-spicy-dish.jpg` | 갤러리 - 한우 요리 | ✅ 실제 사진 반영됨 |
+| `public/images/hanwoo-table-spread-2.jpg` | 갤러리 - 한우 상차림 | ✅ 실제 사진 반영됨 |
+| `public/images/hanwoo-table-spread-1.jpg` | 갤러리 - 곁들이 반찬 | ✅ 실제 사진 반영됨 (소개 섹션과 공유) |
+| `public/images/hanwoo-raw-platter.jpg` | 갤러리 - 한우 세트 | ✅ 실제 사진 반영됨 (모둠 메뉴와 공유) |
+| `public/images/og-image.png` | SNS/카카오톡 공유 시 노출되는 대표 이미지(Open Graph) | ✅ 실제 히어로 사진 기반으로 제작됨 |
 
-> 참고: 매장 내부/룸/단체석/외관/주차장 사진은 `data/gallery.ts`에서 갤러리 섹션에도 함께 재사용되고 있습니다.
+> 참고 1: 매장 내부/룸/단체석 사진은 `data/gallery.ts`의 갤러리 섹션에도 함께 재사용되고 있습니다.
 > 파일을 교체하면 매장 안내 섹션과 갤러리 섹션 양쪽에 자동으로 반영됩니다.
+>
+> 참고 2: `hanwoo-spicy-dish.jpg`(숟가락으로 떠먹는 사진)는 정확한 메뉴명을 알 수 없어 우선
+> 갤러리에만 배치했습니다. 실제 메뉴명을 알려주시면 대표 메뉴 섹션에도 반영할 수 있습니다.
+>
+> 참고 3: 아직 외관 · 주차장 · 안심 · 채끝 · 특수부위 · 된장찌개 · 냉면 사진은 임시 이미지 상태입니다.
+> 해당 사진을 보내주시면 이어서 반영해드릴 수 있습니다.
 
 ## 오시는 길 지도 교체 안내
 

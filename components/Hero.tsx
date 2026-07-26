@@ -9,8 +9,8 @@ export default function Hero() {
       className="relative flex min-h-[88vh] items-center overflow-hidden bg-hanwoo-black text-hanwoo-cream"
     >
       <Image
-        src="/images/hero-main.png"
-        alt="숯불 위에서 노릇하게 구워지는 선명한 마블링의 한우"
+        src="/images/hanwoo-hero-grill.jpg"
+        alt="갓 피운 숯불과 함께 준비된 선명한 마블링의 한우 원육"
         fill
         priority
         sizes="100vw"
