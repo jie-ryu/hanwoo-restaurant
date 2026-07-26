@@ -35,7 +35,7 @@ export default function About() {
         <div className="relative order-2 aspect-[4/5] w-full overflow-hidden rounded-2xl shadow-xl lg:order-1">
           <Image
             src="/images/hanwoo-table-spread-1.jpg"
-            alt={`${storeInfo.name}의 정성스러운 한우 상차림`}
+            alt={`${storeInfo.name}의 정성스러운 한우 원육과 곁들이 반찬 상차림`}
             fill
             sizes="(min-width: 1024px) 40vw, 90vw"
             className="object-cover"

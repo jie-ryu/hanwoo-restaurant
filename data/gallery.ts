@@ -28,7 +28,7 @@ export const galleryImages: GalleryImage[] = [
   {
     id: "gallery-4",
     src: "/images/hanwoo-table-spread-1.jpg",
-    alt: "정갈하게 준비된 곁들이 반찬 한 상",
+    alt: "정갈한 곁들이 반찬과 함께 차려진 한우 원육 한 상",
     category: "table",
   },
   {
