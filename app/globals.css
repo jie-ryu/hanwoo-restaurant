@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+:root {
+  /* ---- 브랜드 컬러 토큰 ---- */
+  --color-hanwoo-black: #1a1512;      /* 검은색 (따뜻한 톤의 블랙) */
+  --color-hanwoo-brown: #3a2a1d;      /* 짙은 갈색 */
+  --color-hanwoo-brown-dark: #241a12; /* 더 짙은 갈색 (헤더/푸터 배경) */
+  --color-hanwoo-cream: #faf5ec;      /* 크림색 (기본 배경) */
+  --color-hanwoo-beige: #ead9bf;      /* 따뜻한 베이지색 */
+  --color-hanwoo-beige-soft: #f3e9d7; /* 연한 베이지 (섹션 배경용) */
+  --color-hanwoo-gold: #b8863a;       /* 포인트 컬러: 금색 */
+  --color-hanwoo-gold-light: #d9b673; /* 밝은 금색 (hover 등) */
+  --color-hanwoo-ember: #8a3b2b;      /* 포인트 컬러: 붉은 갈색 */
+  --color-hanwoo-ember-dark: #6e2e21; /* 진한 붉은 갈색 (hover) */
+
+  --font-display: var(--font-noto-serif-kr);
+  --font-body: var(--font-noto-sans-kr);
+}
+
+@theme inline {
+  --color-hanwoo-black: var(--color-hanwoo-black);
+  --color-hanwoo-brown: var(--color-hanwoo-brown);
+  --color-hanwoo-brown-dark: var(--color-hanwoo-brown-dark);
+  --color-hanwoo-cream: var(--color-hanwoo-cream);
+  --color-hanwoo-beige: var(--color-hanwoo-beige);
+  --color-hanwoo-beige-soft: var(--color-hanwoo-beige-soft);
+  --color-hanwoo-gold: var(--color-hanwoo-gold);
+  --color-hanwoo-gold-light: var(--color-hanwoo-gold-light);
+  --color-hanwoo-ember: var(--color-hanwoo-ember);
+  --color-hanwoo-ember-dark: var(--color-hanwoo-ember-dark);
+
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-hanwoo-cream);
+  color: var(--color-hanwoo-brown-dark);
+  font-family: var(--font-body), system-ui, sans-serif;
+}
+
+/* 시그니처 요소: 등급 배지(스탬프) - 한우 등급 표기 문화에서 착안 */
+.grade-badge {
+  position: relative;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 1.5px solid var(--color-hanwoo-gold-light);
+  border-radius: 9999px;
+  transform: rotate(-6deg);
+}
+
+.grade-badge::before {
+  content: "";
+  position: absolute;
+  inset: 4px;
+  border: 1px solid var(--color-hanwoo-gold-light);
+  border-radius: 9999px;
+  opacity: 0.6;
+}
+
+/* 시그니처 디바이더: 숯불 앰버 그라데이션 라인 */
+.ember-divider {
+  height: 2px;
+  width: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    var(--color-hanwoo-gold) 50%,
+    transparent 100%
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* 접근성: 키보드 포커스 표시 */
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--color-hanwoo-gold);
+  outline-offset: 2px;
+}
